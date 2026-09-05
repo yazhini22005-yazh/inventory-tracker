@@ -92,24 +92,6 @@ The project can be enhanced with:
 - ☁️ Cloud deployment
 - 🤖 AI-based demand prediction
 
-## 📸 Screenshots
-
-Add your project screenshots here:
-
-```text
-screenshots/
-├── dashboard.png
-├── add_product.png
-├── product_list.png
-└── low_stock.png
-```
-
-Example:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-```
-
 ## Author
 
 **Your Name**
